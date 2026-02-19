@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Habit Tracker Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Habit Tracker</h1>
+  <p>Track your daily habit like a calendar heatmap</p>
+
+  <!-- Streak Info -->
+  <div class="stats">
+    <h2>Current Streak: <span id="streak">0</span> days</h2>
+    <h3>Progress: <span id="progressText">0%</span></h3>
+  </div>
+
+  <!-- Weekdays -->
+  <div class="weekdays">
+    <span>Sun</span><span>Mon</span><span>Tue</span>
+    <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+  </div>
+
+  <!-- Calendar Heatmap -->
+  <div id="calendar"></div>
+
+  <button onclick="resetTracker()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
